@@ -160,6 +160,7 @@
 | [0007-reverse-integer](https://github.com/manasdwivedi010/LeetCode-Solutions/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/manasdwivedi010/LeetCode-Solutions/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/manasdwivedi010/LeetCode-Solutions/tree/master/0048-rotate-image) |
+| [0050-powx-n](https://github.com/manasdwivedi010/LeetCode-Solutions/tree/master/0050-powx-n) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/manasdwivedi010/LeetCode-Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/manasdwivedi010/LeetCode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0836-rectangle-overlap](https://github.com/manasdwivedi010/LeetCode-Solutions/tree/master/0836-rectangle-overlap) |
@@ -196,6 +197,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/manasdwivedi010/LeetCode-Solutions/tree/master/0002-add-two-numbers) |
 | [0010-regular-expression-matching](https://github.com/manasdwivedi010/LeetCode-Solutions/tree/master/0010-regular-expression-matching) |
+| [0050-powx-n](https://github.com/manasdwivedi010/LeetCode-Solutions/tree/master/0050-powx-n) |
 | [0206-reverse-linked-list](https://github.com/manasdwivedi010/LeetCode-Solutions/tree/master/0206-reverse-linked-list) |
 | [3483-unique-3-digit-even-numbers](https://github.com/manasdwivedi010/LeetCode-Solutions/tree/master/3483-unique-3-digit-even-numbers) |
 ## String
