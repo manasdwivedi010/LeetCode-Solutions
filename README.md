@@ -614,6 +614,7 @@
 |  |
 | ------- |
 | [0047-permutations-ii](https://github.com/manasdwivedi010/LeetCode-Solutions/tree/master/0047-permutations-ii) |
+| [0052-n-queens-ii](https://github.com/manasdwivedi010/LeetCode-Solutions/tree/master/0052-n-queens-ii) |
 | [0301-remove-invalid-parentheses](https://github.com/manasdwivedi010/LeetCode-Solutions/tree/master/0301-remove-invalid-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/manasdwivedi010/LeetCode-Solutions/tree/master/1096-brace-expansion-ii) |
 ## DP on Trees
@@ -755,4 +756,8 @@
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/manasdwivedi010/LeetCode-Solutions/tree/master/2301-match-substring-after-replacement) |
+## Algorithm X
+|  |
+| ------- |
+| [0052-n-queens-ii](https://github.com/manasdwivedi010/LeetCode-Solutions/tree/master/0052-n-queens-ii) |
 <!---LeetCode Topics End-->
